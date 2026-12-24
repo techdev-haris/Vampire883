@@ -1,19 +1,22 @@
-## Hi there 👋
+<p align="center"><img src="docs/images/cover.png" alt="TechTicker Daily" width="100%" /></p>
 
-<!--
-**Vampire883/Vampire883** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# TechTicker Daily
 
-Here are some ideas to get you started:
+![AI](https://img.shields.io/badge/AI-245B79?style=flat-square) ![Finance](https://img.shields.io/badge/Finance-594495?style=flat-square) ![Markets](https://img.shields.io/badge/Markets-106554?style=flat-square)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-## TechTicker Daily
+I write about AI and financial markets at **[TechTicker Daily](https://techtickerdaily.blogspot.com/)**. I also build apps and tools for the work behind a video, from finding the right shot to cutting highlights.
 
-[TechTicker Daily](https://techtickerdaily.blogspot.com/) — AI, finance and markets, explained simply.
+[Read the blog](https://techtickerdaily.blogspot.com/) · [Browse my repositories](https://github.com/techdev-haris?tab=repositories)
+
+## Selected work
+
+| Project | What you can do |
+| --- | --- |
+| [BYOK AI Chat](https://github.com/techdev-haris/byok-ai-chat) | Switch AI providers in one chat on Android or Windows using your own API keys. |
+| [Local Video Clipper](https://github.com/techdev-haris/local-video-clipper) | Review suggested highlights and export vertical clips with FFmpeg. |
+| [B-roll Library](https://github.com/techdev-haris/b-roll-library) | Find a shot you've already saved before searching for new footage. |
+| [Motion Video Workflow](https://github.com/techdev-haris/motion-video-workflow) | Match a callout or chart reveal to a spoken phrase. |
+
+## Games
+
+For a quick puzzle, try [Gem Block Pop](https://github.com/techdev-haris/gem-block-pop). For a longer trip, take a speedboat to Lighthouse Island in [Turbo Island](https://github.com/techdev-haris/turbo-island-open-world-3d).
